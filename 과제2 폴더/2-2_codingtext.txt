@@ -1,0 +1,20 @@
+#include <string>
+#include <vector>
+
+using namespace std;
+
+int solution(vector<vector<int>> board, int k) {
+    int answer = 0;
+    for(int j = 0; j < board.size(); j++)           //board.size() = 행의 개수 
+    {
+        for(int i = 0; i < board[0].size(); i++)    //board[0].size() = 열의 개수
+        {
+            if(i+j <= k)
+            {
+                answer += board[j][i];
+            }
+        }
+    }
+    
+    return answer;
+}
